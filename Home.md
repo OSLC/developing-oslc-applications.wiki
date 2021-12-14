@@ -1,7 +1,7 @@
 Welcome to the developing-oslc-applications wiki!
 
 # Install Harp
-Follow instrunctions from http://harpjs.com/docs/quick-start
+Follow the instructions from http://harpjs.com/docs/quick-start
 
 # Run the site locally
 Make local changes, and test them locally by running
